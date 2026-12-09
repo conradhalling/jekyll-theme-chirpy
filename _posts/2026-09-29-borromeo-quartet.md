@@ -3,7 +3,7 @@ title: Borromeo String Quartet at NEC’s Jordan Hall
 description: I attended a performance by the Borromeo String Quartet, who played three string quartets by Beethoven.
 date: 2026-09-29 06:41:00 -0400
 author: conrad
-categories: [Cello]
+categories: [Music]
 ---
 
 As part of my new life as a student of the cello, I am going to chamber music
