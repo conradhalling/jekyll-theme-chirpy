@@ -11,7 +11,7 @@ These were my accomplishments for 2024. I had a busy and productive year.
 ## Running
 
 As I described in my
-[running summary for 2024]( {% link _posts/2025-01-02-year-2024-running-summary.md %} ),
+[running summary for 2024](https://conradhalling.com/run/posts/year-2024-running-summary/),
 I had a so-so year of running in 2024 when I had two long gaps in my running.
 I was training to run a half marathon in September, but an injury led to my
 not running that race and taking a long break from running.
