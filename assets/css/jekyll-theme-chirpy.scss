@@ -70,32 +70,13 @@
 
 /*
   - These changes are for conradhalling.com.
-  - Remove the box shadow around the avatar.
-  - Place the avatar in a rectangle instead of a circle.
   - In the sidebar, adjust font size of the site's title to make the title fint
     on one line.
-  - Adjust the font size and style for the subtitle.
 */
-#sidebar #avatar {
-  box-shadow: none;
-  width: 11rem; /* 176 px */
-  height: 7rem; /* 112 px */
-  border-radius: 0 !important;
-}
-
-#sidebar #avatar img {
-  width: 11rem;
-  height: 7rem;
-}
 
 #sidebar .site-title {
   letter-spacing: normal;
   font-size: 1.4rem;
-}
-
-#sidebar .site-subtitle {
-  font-size: 0.9rem;
-  font-style: italic !important;
 }
 
 /*
