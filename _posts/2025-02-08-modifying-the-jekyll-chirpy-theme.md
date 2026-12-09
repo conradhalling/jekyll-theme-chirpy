@@ -8,14 +8,15 @@ categories: [Computing]
 
 ## Introduction
 
-[Jekyll](https://jekyllrb.com) is a tool for building static websites, and the
-popular [Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy) is
-designed for creating a technical blog that contains code blocks, tables, math, and
-figures.
+[Jekyll](https://jekyllrb.com)
+is a tool for building static websites, and the popular
+[Chirpy theme](https://github.com/cotes2020/jekyll-theme-chirpy)
+is designed for creating a technical blog that contains code blocks, tables,
+math, and figures.
 
 Jekyll combined with the Chirpy theme has a complete set of
-[features](https://chirpy.cotes.page/about/#features)—everything I was looking for,
-including the following:
+[features](https://chirpy.cotes.page/about/#features)—everything
+I was looking for, including the following:
 
 - static pages
 - responsive web design
@@ -25,10 +26,11 @@ including the following:
 - easy installation and configuration
 - easy to create and deploy new content
 
-However, I found Chirpy's grayscale theme a little bland. (You can view the default
-Chirpy theme at its [demonstration website](https://chirpy.cotes.page).) I
-wanted to use a larger serif font to make the text content easier to read, and I
-wanted to add more color and contrast.
+However, I found Chirpy's grayscale theme a little bland. (You can view the
+default Chirpy theme at its
+[demonstration website](https://chirpy.cotes.page).)
+I wanted to use a larger serif font to make the text content easier to read, and
+I wanted to add more color and contrast.
 
 I documented my revisions here mainly for my benefit if I needed to go back
 later to review my revisions or make additional revisions. But perhaps these
@@ -80,7 +82,7 @@ font families in `assets/css/jekyll-theme-chirpy.scss` with the following code:
 My later testing revealed that these font families did not provide Chinese,
 Japanese, or Korean (CJK) glyphs, so the browser needed to find and use a system
 font family for these. For an example of the use of Chinese characters, see
-["Jekyll Chirpy Theme Blog Customization"](../jekyll-chirpy-theme-blog-customization/).
+["Jekyll Chirpy Theme Blog Customization"](https://huanyushi.github.io/posts/chirpy-blog-customization/).
 
 For code, the browser needed to use a system-provided monospace font. See
 ["Experimenting with Fonts"](../experimenting-with-fonts/) for examples.
@@ -753,10 +755,9 @@ div.post-meta div:nth-child(2) {
 
 ### Display Search Results
 
-The search tool provided by the Jekyll Chirpy theme searched titles,
-URLs, categories, tags, dates, and descriptions by default, as configured in the
-file `assets/js/data/search.json`. The search did not include page or post
-contents.
+The search tool provided by the Jekyll Chirpy theme searched titles, URLs,
+categories, tags, dates, and descriptions by default, as configured in the file
+`assets/js/data/search.json`. The search did not include page or post contents.
 
 I modified the presentation of search results to use cards, where the user could
 click anywhere on a card to go to the post found by the search. (This was
@@ -772,10 +773,10 @@ I modified the following files:
 
 ### Display the Avatar
 
-In the default theme, the avatar was displayed in a circle at the top of the
-left panel. The circle was created using the `border-radius` style. For my blog
-at [conradhalling.com](https://conradhalling.com/blog/), I displayed the avatar
-in a rectangle using the following changes:
+In the default theme, the avatar is displayed in a circle at the top of the
+left panel. The circle is created using the `border-radius` style. For my
+[bicycling blog](https://conradhalling.com/bicycle/),
+I modified the SCSS to display the avatar in a rectangle:
 
 ```scss
 #sidebar #avatar {
@@ -809,3 +810,10 @@ in branch
 [conradhalling](https://github.com/conradhalling/jekyll-theme-chirpy/tree/conradhalling)
 or branch
 [sphaerula](https://github.com/conradhalling/jekyll-theme-chirpy/tree/sphaerula).
+
+## Other Customizations
+
+[Huanyu Shi](https://huanyushi.github.io/)
+provides directions (in Chinese) for making other
+[customizations](https://huanyushi.github.io/posts/chirpy-blog-customization/)
+to the Chirpy theme.
