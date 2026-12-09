@@ -30,13 +30,13 @@ I rode 969 miles this year.
 I finished three early-summer bicycle tours:
 
 -   One night at
-    [Spacious Skies Minute Man Campground]( {% link _posts/2024-05-19-spacious-skies-minute-man-day-one.md %} )
+    [Spacious Skies Minute Man Campground](https://conradhalling.com/bicycle/posts/spacious-skies-minute-man-day-one/)
 
 -   A five-night tour to
-    [Otter River State Forest]( {% link _posts/2024-05-30-otter-river-day-one.md %} )
+    [Otter River State Forest](https://conradhalling.com/bicycle/posts/otter-river-day-one/)
     to join fellow AMC members on their annual one-night tour
 
--   A two-night solo tour to [Massasoit State Park]( {% link _posts/2024-07-01-massasoit-day-one.md %} )
+-   A two-night solo tour to [Massasoit State Park](https://conradhalling.com/bicycle/posts/massasoit-day-one/)
 
 I completed sixteen day rides longer than 25 miles.
 
