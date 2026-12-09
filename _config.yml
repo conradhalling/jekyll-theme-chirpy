@@ -16,11 +16,10 @@ timezone: America/New_York
 
 title: Conrad Halling
 
-tagline: Books, science, music, computing, running, and other topics.
-
+tagline: Books, science, music, computing, and other topics.
 
 description: >- # used by seo meta and the atom feed
-  This is a blog about running, books, computing, science, music, and other topics.
+  This is a blog about books, science, music, computing, and other topics.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
