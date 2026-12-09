@@ -24,8 +24,8 @@ injuries.
 ## Bicycling
 
 -   I rode two late-summer solo bicycle tours:
-    -   [Lorraine Campground]( {% link _posts/2025-08-27-lorraine-campground-day-one.md %} ) (two nights)
-    -   [Cape Cod 2025]( {% link _posts/2025-09-03-cape-cod-2025-day-one.md %} ) (seven nights)
+    -   [Lorraine Campground](https://conradhalling.com/bicycle/posts/lorraine-campground-day-one/) (two nights)
+    -   [Cape Cod 2025](https://conradhalling.com/bicycle/posts/cape-cod-2025-day-one/) (seven nights)
 -   I finished nine day rides of twenty-five miles or more
 -   I rode 729 total miles, 25% less distance than in 2024
 -   My longest day was 46.1 miles on my loaded touring bicycle on the last day of my bicycle tour to Cape Cod
