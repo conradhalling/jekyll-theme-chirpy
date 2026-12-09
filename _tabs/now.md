@@ -4,14 +4,7 @@ icon: fas fa-calendar
 order: 2
 ---
 
-## Tuesday, December 8, 2026
-
-### Bicycling
-
-After summer trips to the White Mountains of New Hampshire and to Cape Cod, I am
-not riding right now because the weather is too cold. I recently moved
-my posts about bicycling to my
-[bicycling blog](https://conradhalling.com/bicycle/).
+## Wednesday, December 9, 2026
 
 ### Music
 
@@ -22,20 +15,6 @@ at
 in Cambridge, Massachusetts. See my separate
 [cello journal](https://conradhalling.com/cello/)
 for more details.
-
-### Running
-
-For the first five months of 2026, I was running every other day, averaging ten
-miles per week, and running a 5-km race about once a month. I started doing hill
-repeats to build strength and speed. I joined the
-[Somerville Road Runners](https://www.srr.org/)
-on the advice of a good friend who is a member, and I went on two group runs.
-
-Then, as happens to me once or twice a year, I began having problems with my
-left knee, and I have not run since May 24. My knee is slowly improving.
-
-I am saddened to report that two runner friends have died this year, one of
-ALS, the other of a sudden cardiac incident. I miss them.
 
 ### Reading
 
@@ -63,3 +42,19 @@ I want to learn Apple's Metal graphics language and Swift programming language
 so I can write a macOS application using Metal graphics. In August, I
 started an online course from [Codecademy](https://www.codecademy.com) that is
 teaching me the Swift programming language.
+
+### Bicycling
+
+After summer trips to the White Mountains of New Hampshire and to Cape Cod, I am
+not riding right now because the weather is too cold.
+
+I recently moved my posts about bicycling to my
+[bicycling blog](https://conradhalling.com/bicycle/).
+
+### Running
+
+As happens to me once or twice a year, I began having problems with my
+left knee, and I have not run since May 24. My knee is slowly improving.
+
+I recently moved my posts about running to my
+[running blog](https://conradhalling.com/run/).
