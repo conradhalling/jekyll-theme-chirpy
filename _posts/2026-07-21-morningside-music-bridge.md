@@ -3,7 +3,7 @@ title: "Morningside Music Bridge Emerging Artists Recital"
 description: "I attended a young artists recital for students of the piano, violin, viola, or cello."
 date: 2026-07-21 06:16:00 -0400
 author: conrad
-categories: [Cello]
+categories: [Music]
 ---
 
 Last night (July 20, 2026), I attended a

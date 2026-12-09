@@ -3,7 +3,7 @@ title: Yo-Yo Ma and the Boston Symphony Orchestra
 description: I attended opening night of the 2026–2027 season of the Boston Symphony Orchestra featuring Yo-Yo Ma playing Elgar's Cello Concerto.
 date: 2026-09-18 17:56:00 -0400
 author: conrad
-categories: [Cello]
+categories: [Music]
 ---
 
 Cello students are encouraged to watch and listen to other cellists play. With
