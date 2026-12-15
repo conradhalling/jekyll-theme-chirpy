@@ -35,4 +35,8 @@ music is original and sublime. The tune "The Mandalorian and Grogo" sounds like
 it was written for television. Some of the music reminds me of the compositions
 of Mike Oldfield.
 
+My views of this movie echo those expressed in the
+[review](https://www.nytimes.com/2026/05/21/movies/the-mandalorian-and-grogu-review.html)
+by Natalia Winkelman in the <cite>New York Times</cite>.
+
 Rating: Two stars out of five, fair.
