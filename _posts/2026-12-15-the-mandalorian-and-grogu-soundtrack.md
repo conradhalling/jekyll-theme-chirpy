@@ -1,7 +1,7 @@
 ---
 title: The Mandalorian and Grogu Soundtrack
 author: conrad
-description: I enjoyed the soundtrack of the movie "The Mandalorian and Grogo” enough to listen to it several times carefully.
+description: I enjoyed the soundtrack of the movie "The Mandalorian and Grogu” enough to listen to it several times carefully.
 date: 2026-12-15 16:35:00 -0400
 categories: [Music]
 ---

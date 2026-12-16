@@ -1,7 +1,7 @@
 ---
 title: The Mandalorian and Grogu
 author: conrad
-description: This is my short review of the disappointing movie “The Mandalorian and Grogo.”
+description: This is my short review of the disappointing movie “The Mandalorian and Grogu.”
 date: 2026-12-11 10:31:00 -0400
 categories: [Movies]
 ---
@@ -31,7 +31,7 @@ The voice acting for Rotta the Hutt was in my opinion abysmal.
 
 As I'm writing this post, I'm listening to listen to soundtrack by [Ludwig
 Göransson](https://en.wikipedia.org/wiki/Ludwig_G%C3%B6ransson). Some of the
-music is original and sublime. The tune "The Mandalorian and Grogo" sounds like
+music is original and sublime. The tune "The Mandalorian and Grogu" sounds like
 it was written for television. Some of the music reminds me of the compositions
 of Mike Oldfield.
 
