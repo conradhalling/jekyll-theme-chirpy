@@ -1,7 +1,7 @@
 ---
-title: Prepare for the AI Apocalypse
+title: Preparing for the AI Apocalypse
 author: conrad
-description: I have seen a spate of articles about preparing for the collapse of online services caused by uncontrolled AI agents.
+description: I have seen a spate of articles about how to prepare for the collapse of online services caused by uncontrolled AI agents.
 date: 2026-12-21 09:34:00 -0400
 categories: [Other]
 ---
@@ -68,17 +68,26 @@ a solar charger. It has a flashlight.
 ### Other Supplies
 
 It's a good idea to have a camping stove and fuel for heating food and boiling
-water. I already own an MSR camping stove, but I should buy one more fuel
-canister.
+water. I already own an
+[MSR PocketRocket Deluxe Stove Kit](https://cascadedesigns.com/products/pocketrocket-deluxe-stove-kit),
+but I should buy one more fuel canister.
 
-I already own three energy banks for recharging phones and lights.
+I already own three fully charged
+[Anker energy banks](https://www.anker.com/collections/power-banks)
+for recharging phones and lights.
 
-We own two or three emergency lights. I need to check the batteries.
+We own two or three emergency lights, and I have two lights I use for camping,
+one powered by 9-volt batteries, which we have plenty of. I keep a rechargeable
+LED flashlight on my keychain. For ordinary use, I need to charge it about once
+a month.
 
 If you're a hiker or camper, you might already own a water filter. I just
-ordered a water filter with two-liter capacity from REI. Where I live, we might
-have to collect water from the Charles River, the Mystic River, or a nearby pond
-such as Spy Pond or Fresh Pond.
+ordered a
+[Sawyer water filter](https://www.rei.com/product/247832/sawyer-squeeze-water-filtration-system-with-cnoc-premium-2-liter-bladder)
+with two-liter capacity from REI. Where I live, if the water system fails, we
+might have to collect water from the Charles River, the Mystic River, or a
+nearby pond such as Spy Pond or Fresh Pond. Water from these sources would need
+to be filtered or sterilized.
 
 Ordinary sodium hypochlorite (chlorine bleach) can be used for disinfecting
 water, and it's cheap and readily available. Use 6 drops of 8% bleach or 8 drops
